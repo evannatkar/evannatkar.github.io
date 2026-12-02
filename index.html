@@ -1,0 +1,1138 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>柔柔影视好看电影电视剧免费观看_高清剧集在线看_国产剧美剧韩剧片单</title>
+<meta name="description" content="柔柔影视好看电影电视剧免费观看，聚合国产剧、美剧、韩剧、日剧与院线电影，提供每周更新日历、类型片单、深度解析、观众评论与热播榜单，适合追剧党和电影爱好者找片参考。">
+<meta name="keywords" content="高清剧集在线看,国产剧片单,美剧韩剧推荐,院线电影盘点,追剧更新日历">
+<style>
+:root{
+  --bg:#0e1016;
+  --bg-soft:#151824;
+  --panel:#1b1f2e;
+  --panel-2:#232838;
+  --line:#2f3549;
+  --line-soft:#262b3c;
+  --text:#eef1f8;
+  --text-2:#b6bdcf;
+  --text-3:#8b93a8;
+  --brand:#ff5a7a;
+  --brand-2:#ff9a5a;
+  --brand-soft:rgba(255,90,122,.14);
+  --accent:#4fd1c5;
+  --accent-soft:rgba(79,209,197,.14);
+  --gold:#f5c451;
+  --radius:14px;
+  --radius-sm:9px;
+  --shadow:0 12px 34px rgba(0,0,0,.38);
+  --shadow-sm:0 4px 14px rgba(0,0,0,.26);
+  --gap:22px;
+  --maxw:1320px;
+  --ann-h:38px;
+  --head-h:64px;
+  --font:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;background:
+    radial-gradient(1100px 520px at 12% -10%,rgba(255,90,122,.13),transparent 62%),
+    radial-gradient(900px 480px at 92% 2%,rgba(79,209,197,.09),transparent 60%),
+    var(--bg);
+  color:var(--text);font-family:var(--font);font-size:15px;line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{margin:0;line-height:1.35;font-weight:700}
+p{margin:0 0 12px}
+ul,ol{margin:0;padding:0;list-style:none}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+section[id]{scroll-margin-top:calc(var(--ann-h) + var(--head-h) + 14px)}
+
+/* ============ 吸顶公告条 ============ */
+.announce{
+  position:sticky;top:0;z-index:60;height:var(--ann-h);
+  background:linear-gradient(90deg,#2a1b2c,#3a1f2a 45%,#1f2433);
+  border-bottom:1px solid rgba(255,255,255,.07);
+  display:flex;align-items:center;overflow:hidden;
+}
+.announce-inner{
+  width:100%;max-width:var(--maxw);margin:0 auto;padding:0 20px;
+  display:flex;align-items:center;gap:14px;font-size:12.5px;color:var(--text-2);
+}
+.announce-tag{
+  flex:0 0 auto;background:var(--brand);color:#fff;font-weight:700;
+  font-size:11px;letter-spacing:.5px;padding:2px 8px;border-radius:20px;
+}
+.announce-track{display:flex;gap:26px;overflow:hidden;white-space:nowrap}
+.announce-track span{display:inline-flex;align-items:center;gap:6px}
+.announce-track b{color:var(--gold);font-weight:600}
+.announce-track i{font-style:normal;color:var(--accent)}
+
+/* ============ 吸顶页头 ============ */
+.header{
+  position:sticky;top:var(--ann-h);z-index:55;height:var(--head-h);
+  background:rgba(14,16,22,.9);backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line-soft);
+}
+.header-inner{
+  max-width:var(--maxw);margin:0 auto;height:100%;padding:0 20px;
+  display:flex;align-items:center;gap:20px;
+}
+.logo{display:flex;align-items:center;gap:10px;flex:0 0 auto}
+.logo-mark{width:34px;height:34px;flex:0 0 auto}
+.logo-text{font-size:17px;font-weight:800;letter-spacing:.4px;white-space:nowrap}
+.logo-text em{font-style:normal;color:var(--brand)}
+.nav{display:flex;gap:2px;margin-left:8px;flex:1 1 auto;overflow:hidden}
+.nav a{
+  font-size:13.5px;color:var(--text-2);padding:7px 11px;border-radius:8px;
+  white-space:nowrap;transition:.18s;
+}
+.nav a:hover{color:var(--text);background:var(--panel-2)}
+.head-tools{display:flex;align-items:center;gap:10px;flex:0 0 auto}
+.search-box{position:relative;display:flex;align-items:center}
+.search-box input{
+  width:190px;height:34px;border-radius:20px;border:1px solid var(--line);
+  background:var(--panel);color:var(--text);padding:0 12px 0 32px;font-size:13px;
+  font-family:inherit;transition:.2s;
+}
+.search-box input::placeholder{color:var(--text-3)}
+.search-box input:focus{width:230px;border-color:var(--brand);outline:none}
+.search-icon{position:absolute;left:11px;top:50%;transform:translateY(-50%);width:13px;height:13px;stroke:var(--text-3);pointer-events:none}
+.search-result{
+  position:absolute;top:42px;right:0;width:320px;max-height:340px;overflow:auto;
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-sm);
+  box-shadow:var(--shadow);padding:6px;display:none;z-index:70;
+}
+.search-result.active{display:block}
+.search-result a{display:block;padding:8px 10px;border-radius:6px;font-size:13px;color:var(--text-2)}
+.search-result a:hover{background:var(--panel-2);color:var(--text)}
+.search-result a b{color:var(--brand);font-weight:600}
+.search-empty{padding:14px 10px;font-size:13px;color:var(--text-3);text-align:center}
+.btn-login{
+  height:34px;padding:0 16px;border-radius:20px;border:none;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;
+  font-size:13px;font-weight:700;white-space:nowrap;
+}
+.btn-login:hover{filter:brightness(1.08)}
+
+/* ============ 首屏 ============ */
+.hero{
+  position:relative;overflow:hidden;
+  border-bottom:1px solid var(--line-soft);
+  background:
+    radial-gradient(720px 360px at 78% 18%,rgba(255,90,122,.16),transparent 66%),
+    linear-gradient(180deg,rgba(27,31,46,.55),transparent);
+}
+.hero-inner{
+  max-width:var(--maxw);margin:0 auto;padding:52px 20px 46px;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:center;
+}
+.hero-eyebrow{
+  display:inline-flex;align-items:center;gap:8px;font-size:12.5px;color:var(--accent);
+  background:var(--accent-soft);border:1px solid rgba(79,209,197,.3);
+  padding:4px 12px;border-radius:20px;margin-bottom:18px;font-weight:600;
+}
+.hero-eyebrow i{width:6px;height:6px;border-radius:50%;background:var(--accent);display:inline-block}
+.hero h1{
+  font-size:clamp(26px,3.1vw,40px);letter-spacing:-.5px;margin-bottom:16px;
+  background:linear-gradient(100deg,#fff 20%,#ffc3cf 62%,#ffd7a8);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero-desc{font-size:15px;color:var(--text-2);max-width:560px;margin-bottom:24px}
+.hero-desc strong{color:var(--gold);font-weight:600}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:26px}
+.btn-primary,.btn-ghost{
+  display:inline-flex;align-items:center;gap:8px;height:44px;padding:0 22px;
+  border-radius:24px;font-size:14px;font-weight:700;transition:.2s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 8px 24px rgba(255,90,122,.3)}
+.btn-primary:hover{transform:translateY(-1px);box-shadow:0 12px 28px rgba(255,90,122,.4)}
+.btn-ghost{background:transparent;color:var(--text);border:1px solid var(--line)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand)}
+.hero-stats{display:flex;gap:34px;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:21px;color:var(--gold);font-weight:800;line-height:1.2}
+.hero-stats div span{font-size:12.5px;color:var(--text-3)}
+.hero-visual{position:relative;min-height:300px}
+.poster-stack{position:relative;width:100%;height:340px}
+.poster-card{
+  position:absolute;border-radius:12px;overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid rgba(255,255,255,.09);
+}
+.poster-card img{width:100%;height:100%;object-fit:cover}
+.poster-a{width:52%;height:74%;left:0;top:6%;transform:rotate(-5deg);z-index:2}
+.poster-b{width:50%;height:70%;right:2%;top:0;transform:rotate(5deg);z-index:1}
+.poster-c{width:44%;height:56%;left:28%;bottom:0;transform:rotate(3deg);z-index:3}
+.hero-badge{
+  position:absolute;right:6%;bottom:8%;z-index:4;
+  background:rgba(20,23,34,.94);border:1px solid var(--line);border-radius:12px;
+  padding:10px 14px;font-size:12.5px;color:var(--text-2);box-shadow:var(--shadow-sm);
+}
+.hero-badge b{display:block;color:var(--gold);font-size:15px;font-weight:800}
+
+/* ============ 布局 ============ */
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 20px}
+.layout{
+  display:grid;grid-template-columns:176px minmax(0,1fr) 252px;
+  gap:var(--gap);padding:34px 0 60px;align-items:start;
+}
+.channel-col,.side-col{position:sticky;top:calc(var(--ann-h) + var(--head-h) + 18px)}
+.panel{
+  background:var(--panel);border:1px solid var(--line-soft);border-radius:var(--radius);
+  padding:16px 15px;box-shadow:var(--shadow-sm);
+}
+.panel + .panel{margin-top:var(--gap)}
+.panel-title{
+  font-size:13px;font-weight:700;color:var(--text);letter-spacing:.6px;
+  display:flex;align-items:center;gap:8px;margin-bottom:13px;padding-bottom:10px;
+  border-bottom:1px solid var(--line-soft);
+}
+.panel-title::before{content:"";width:3px;height:13px;border-radius:2px;background:linear-gradient(var(--brand),var(--brand-2))}
+.channel-list li + li{margin-top:3px}
+.channel-list a{
+  display:flex;align-items:center;justify-content:space-between;gap:6px;
+  padding:7px 9px;border-radius:8px;font-size:13.5px;color:var(--text-2);transition:.16s;
+}
+.channel-list a:hover{background:var(--panel-2);color:var(--text)}
+.channel-list a span{font-size:11px;color:var(--text-3)}
+.rank-list li{display:flex;gap:9px;align-items:flex-start;padding:7px 0;font-size:13px;color:var(--text-2)}
+.rank-list li + li{border-top:1px dashed var(--line-soft)}
+.rank-num{
+  flex:0 0 18px;height:18px;border-radius:5px;background:var(--panel-2);
+  font-size:11px;font-weight:700;color:var(--text-3);display:flex;align-items:center;justify-content:center;
+  margin-top:2px;
+}
+.rank-list li:nth-child(1) .rank-num{background:var(--brand);color:#fff}
+.rank-list li:nth-child(2) .rank-num{background:rgba(255,154,90,.85);color:#fff}
+.rank-list li:nth-child(3) .rank-num{background:rgba(245,196,81,.85);color:#2a2200}
+.rank-list a:hover{color:var(--brand)}
+.rank-list small{display:block;color:var(--text-3);font-size:11.5px}
+
+/* ============ 正文板块通用 ============ */
+.block{margin-bottom:44px}
+.block-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:18px;flex-wrap:wrap}
+.block-head h2{font-size:20px;letter-spacing:-.2px;display:flex;align-items:center;gap:10px}
+.block-head h2::before{content:"";width:4px;height:18px;border-radius:2px;background:linear-gradient(var(--brand),var(--brand-2))}
+.block-head p{font-size:13px;color:var(--text-3);margin:0}
+.block-more{font-size:12.5px;color:var(--brand);white-space:nowrap}
+.block-more:hover{text-decoration:underline}
+
+/* 概览 */
+.overview{background:var(--bg-soft);border:1px solid var(--line-soft);border-radius:var(--radius);padding:24px 26px}
+.overview p{font-size:14.5px;color:var(--text-2);line-height:1.85}
+.overview strong{color:var(--text);font-weight:700}
+.overview .hl{color:var(--gold);font-weight:600}
+.overview-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.overview-tags span{font-size:12px;color:var(--accent);background:var(--accent-soft);padding:3px 10px;border-radius:20px}
+
+/* 精选卡片 */
+.card-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.card{
+  background:var(--panel);border:1px solid var(--line-soft);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:.2s;
+}
+.card:hover{transform:translateY(-3px);border-color:rgba(255,90,122,.45);box-shadow:var(--shadow)}
+.card-thumb{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--panel-2)}
+.card-thumb img{width:100%;height:100%;object-fit:cover;transition:.35s}
+.card:hover .card-thumb img{transform:scale(1.05)}
+.card-score{
+  position:absolute;right:9px;top:9px;background:rgba(12,14,20,.86);
+  color:var(--gold);font-size:12px;font-weight:800;padding:2px 8px;border-radius:20px;
+  border:1px solid rgba(245,196,81,.35);
+}
+.card-body{padding:13px 14px 15px;display:flex;flex-direction:column;flex:1}
+.card-type{font-size:11.5px;color:var(--brand);font-weight:700;margin-bottom:5px;letter-spacing:.4px}
+.card-body h3{font-size:15px;margin-bottom:7px;line-height:1.4}
+.card-desc{font-size:12.8px;color:var(--text-3);line-height:1.72;flex:1;margin-bottom:11px}
+.card-tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+.card-tags span{font-size:11px;color:var(--text-2);background:var(--panel-2);padding:2px 8px;border-radius:5px}
+.card-meta{display:flex;justify-content:space-between;font-size:11.5px;color:var(--text-3);border-top:1px solid var(--line-soft);padding-top:9px}
+.card-meta b{color:var(--accent);font-weight:600}
+
+/* 最新更新列表 */
+.update-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 26px}
+.update-item{display:flex;gap:12px;padding:12px 0;border-bottom:1px dashed var(--line-soft);align-items:flex-start}
+.update-time{flex:0 0 62px;font-size:11.5px;color:var(--text-3);padding-top:2px}
+.update-item h4{font-size:13.8px;font-weight:600;margin-bottom:3px}
+.update-item p{font-size:12.5px;color:var(--text-3);margin:0}
+.update-item .tag-ep{color:var(--brand);font-size:11px;font-weight:700;margin-left:6px}
+
+/* 分类入口 */
+.cat-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.cat-btn{
+  display:flex;flex-direction:column;gap:4px;align-items:flex-start;
+  background:var(--panel);border:1px solid var(--line-soft);border-radius:var(--radius-sm);
+  padding:13px 14px;color:var(--text);transition:.18s;text-align:left;
+}
+.cat-btn:hover{border-color:var(--brand);background:var(--panel-2)}
+.cat-btn strong{font-size:14px}
+.cat-btn span{font-size:11.5px;color:var(--text-3)}
+.cat-btn.on{background:var(--brand-soft);border-color:var(--brand)}
+.cat-btn.on strong{color:var(--brand)}
+
+/* 深度解析 */
+.article{background:var(--panel);border:1px solid var(--line-soft);border-radius:var(--radius);padding:28px 30px}
+.article h3{font-size:16.5px;margin:24px 0 10px;color:var(--text);display:flex;align-items:center;gap:9px}
+.article h3:first-child{margin-top:0}
+.article h3::before{content:"";width:7px;height:7px;border-radius:2px;background:var(--brand);flex:0 0 auto}
+.article p{font-size:14.2px;color:var(--text-2);line-height:1.9}
+.article ul{margin:10px 0 16px;padding-left:2px}
+.article ul li{font-size:14px;color:var(--text-2);padding-left:20px;position:relative;margin-bottom:8px;line-height:1.8}
+.article ul li::before{content:"";position:absolute;left:4px;top:11px;width:6px;height:6px;border-radius:50%;background:var(--brand-2);opacity:.85}
+.article strong{color:var(--text)}
+.article .quote{
+  border-left:3px solid var(--accent);background:var(--accent-soft);
+  padding:12px 16px;border-radius:0 10px 10px 0;font-size:13.6px;color:var(--text-2);margin:16px 0;
+}
+
+/* 对照面板 */
+.compare{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.compare-card{background:var(--panel);border:1px solid var(--line-soft);border-radius:var(--radius);padding:18px 19px}
+.compare-card h4{font-size:14.5px;margin-bottom:10px;color:var(--brand)}
+.compare-card.b h4{color:var(--accent)}
+.compare-card dl{margin:0;font-size:13px;color:var(--text-2)}
+.compare-card dt{font-weight:600;color:var(--text);margin-top:9px}
+.compare-card dd{margin:2px 0 0}
+
+/* 步骤 */
+.steps{display:grid;gap:12px}
+.step{display:flex;gap:14px;background:var(--panel);border:1px solid var(--line-soft);border-radius:var(--radius-sm);padding:14px 16px}
+.step-no{
+  flex:0 0 26px;height:26px;border-radius:50%;background:var(--brand-soft);color:var(--brand);
+  font-weight:800;font-size:13px;display:flex;align-items:center;justify-content:center;
+}
+.step h4{font-size:14px;margin-bottom:4px}
+.step p{font-size:12.8px;color:var(--text-3);margin:0}
+
+/* FAQ */
+.faq details{
+  background:var(--panel);border:1px solid var(--line-soft);border-radius:var(--radius-sm);
+  padding:0 16px;margin-bottom:10px;
+}
+.faq details[open]{border-color:rgba(255,90,122,.4)}
+.faq summary{
+  list-style:none;cursor:pointer;padding:14px 0;font-size:14.2px;font-weight:600;
+  display:flex;justify-content:space-between;gap:14px;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:17px;color:var(--brand);font-weight:400;flex:0 0 auto;transition:.2s}
+.faq details[open] summary::after{content:"–"}
+.faq .faq-body{font-size:13.4px;color:var(--text-2);padding:0 0 15px;line-height:1.85}
+
+/* 评论 */
+.comment-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.comment{background:var(--panel);border:1px solid var(--line-soft);border-radius:var(--radius-sm);padding:13px 15px}
+.comment-top{display:flex;align-items:center;gap:9px;margin-bottom:7px}
+.avatar{
+  width:26px;height:26px;border-radius:50%;flex:0 0 auto;
+  display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;color:#fff;
+}
+.comment-top b{font-size:12.8px;font-weight:600}
+.comment-top em{font-style:normal;font-size:11px;color:var(--text-3);margin-left:auto}
+.comment p{font-size:13px;color:var(--text-2);margin:0;line-height:1.75}
+.comment .cmt-ref{color:var(--accent);font-weight:600}
+
+/* 资讯 */
+.news-list{display:grid;gap:14px}
+.news-item{display:grid;grid-template-columns:180px minmax(0,1fr);gap:16px;background:var(--panel);border:1px solid var(--line-soft);border-radius:var(--radius);overflow:hidden;transition:.2s}
+.news-item:hover{border-color:rgba(79,209,197,.4)}
+.news-item img{width:100%;height:100%;min-height:112px;object-fit:cover}
+.news-body{padding:14px 16px 14px 0}
+.news-date{font-size:11.5px;color:var(--text-3);margin-bottom:5px}
+.news-body h4{font-size:14.5px;margin-bottom:6px}
+.news-body p{font-size:12.8px;color:var(--text-3);margin:0;line-height:1.7}
+
+/* 相关推荐标签 */
+.tag-index{display:flex;flex-wrap:wrap;gap:10px}
+.tag-index a{
+  font-size:13px;color:var(--text-2);background:var(--panel);border:1px solid var(--line-soft);
+  padding:7px 14px;border-radius:20px;transition:.18s;
+}
+.tag-index a:hover{color:var(--brand);border-color:var(--brand);background:var(--brand-soft)}
+.tag-index a i{font-style:normal;color:var(--text-3);font-size:11.5px;margin-left:5px}
+
+/* 时间线 */
+.timeline{position:relative;padding-left:22px}
+.timeline::before{content:"";position:absolute;left:5px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--brand),transparent)}
+.tl-item{position:relative;padding-bottom:18px}
+.tl-item::before{content:"";position:absolute;left:-22px;top:6px;width:10px;height:10px;border-radius:50%;background:var(--panel);border:2px solid var(--brand)}
+.tl-item:last-child{padding-bottom:0}
+.tl-date{font-size:11.5px;color:var(--gold);font-weight:700;margin-bottom:3px}
+.tl-item h4{font-size:13.8px;margin-bottom:3px}
+.tl-item p{font-size:12.6px;color:var(--text-3);margin:0}
+
+/* 页尾 */
+.footer{border-top:1px solid var(--line-soft);background:linear-gradient(180deg,rgba(21,24,36,.4),rgba(14,16,22,.9));margin-top:20px}
+.footer-inner{max-width:var(--maxw);margin:0 auto;padding:40px 20px 26px}
+.footer-top{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:30px;margin-bottom:30px}
+.footer-brand p{font-size:12.8px;color:var(--text-3);margin:12px 0 0;max-width:300px;line-height:1.8}
+.footer-col h4{font-size:13px;margin-bottom:12px;color:var(--text)}
+.footer-col li{margin-bottom:7px}
+.footer-col a{font-size:12.7px;color:var(--text-3)}
+.footer-col a:hover{color:var(--brand)}
+.footer-bottom{border-top:1px solid var(--line-soft);padding-top:18px;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;font-size:12px;color:var(--text-3)}
+
+@media (max-width:1024px){
+  .layout{grid-template-columns:minmax(0,1fr) 250px}
+  .channel-col{display:none}
+  .nav{overflow-x:auto;scrollbar-width:none}
+  .nav::-webkit-scrollbar{display:none}
+  .hero-inner{grid-template-columns:1fr;gap:30px}
+  .hero-visual{max-width:440px}
+  .card-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cat-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .footer-top{grid-template-columns:1fr 1fr}
+}
+@media (max-width:740px){
+  :root{--ann-h:34px;--head-h:58px}
+  .announce-track span:nth-child(n+2){display:none}
+  .layout{grid-template-columns:minmax(0,1fr);padding-top:22px}
+  .side-col{position:static;order:3}
+  .nav{display:none}
+  .search-box input{width:130px}
+  .search-box input:focus{width:160px}
+  .search-result{width:260px}
+  .hero-inner{padding:34px 20px 32px}
+  .hero-stats{gap:24px}
+  .poster-stack{height:280px}
+  .card-grid{grid-template-columns:minmax(0,1fr)}
+  .update-list{grid-template-columns:minmax(0,1fr)}
+  .cat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .compare{grid-template-columns:1fr}
+  .comment-grid{grid-template-columns:1fr}
+  .news-item{grid-template-columns:120px minmax(0,1fr)}
+  .article{padding:20px 18px}
+  .overview{padding:18px}
+  .footer-top{grid-template-columns:1fr 1fr;gap:22px}
+  .btn-login{padding:0 12px;font-size:12px}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- 吸顶公告条 -->
+<div class="announce">
+  <div class="announce-inner">
+    <span class="announce-tag">更新</span>
+    <div class="announce-track">
+      <span><b>11月25日</b> 本周新增 <i>14</i> 部剧集、<i>9</i> 部电影上线</span>
+      <span>《长夜行舟》第 18 集已更新</span>
+      <span>冬季档 12 部新剧定档 12 月</span>
+      <span>「悬疑推理」专区新增 6 条片单</span>
+    </div>
+  </div>
+</div>
+
+<!-- 吸顶页头 -->
+<header class="header">
+  <div class="header-inner">
+    <a class="logo" href="/#top" aria-label="柔柔影视首页">
+      <svg class="logo-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+        <rect x="2" y="2" width="36" height="36" rx="11" fill="url(#lg1)"/>
+        <path d="M16 13.5v13l11-6.5-11-6.5z" fill="#fff"/>
+        <circle cx="31" cy="10" r="3.4" fill="#ffd7a8"/>
+        <defs>
+          <linearGradient id="lg1" x1="2" y1="2" x2="38" y2="38" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#ff5a7a"/><stop offset="1" stop-color="#ff9a5a"/>
+          </linearGradient>
+        </defs>
+      </svg>
+      <span class="logo-text">柔柔<em>影视</em></span>
+    </a>
+    <nav class="nav" aria-label="主导航">
+      <a href="/#pick">精选片单</a>
+      <a href="/#update">更新日历</a>
+      <a href="/#channel">频道分类</a>
+      <a href="/#deep">深度解析</a>
+      <a href="/#guide">观看指南</a>
+      <a href="/#faq">常见问题</a>
+      <a href="/#comments">观众评论</a>
+      <a href="/#news">影视资讯</a>
+    </nav>
+    <div class="head-tools">
+      <div class="search-box">
+        <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg>
+        <input type="search" id="siteSearch" placeholder="搜剧名 / 类型 / 演员" aria-label="站内搜索">
+        <div class="search-result" id="searchResult" role="listbox" aria-label="搜索结果"></div>
+      </div>
+      <button class="btn-login" type="button">登录追剧</button>
+    </div>
+  </div>
+</header>
+
+<!-- 首屏 -->
+<section class="hero" id="top">
+  <div class="hero-inner">
+    <div>
+      <span class="hero-eyebrow"><i></i>2026 冬季档 · 每日 09:30 更新片单</span>
+      <h1>柔柔影视好看电影电视剧免费观看</h1>
+      <p class="hero-desc">
+        聚合<strong>国产剧、美剧、韩剧、日剧</strong>与院线电影，按悬疑推理、都市情感、古装权谋、科幻末日等类型整理成可直接开看的片单，
+        提供每周更新日历、单集看点拆解与真实观众评分，帮你判断一部剧值不值得追、一部电影值不值得留到周末。
+      </p>
+      <div class="hero-actions">
+        <a class="btn-primary" href="/#pick">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+          看今日精选片单
+        </a>
+        <a class="btn-ghost" href="/#update">本周更新日历</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>4,860+</strong><span>在库影视条目</span></div>
+        <div><strong>312</strong><span>本周更新集数</span></div>
+        <div><strong>9.1</strong><span>本月口碑最高分</span></div>
+        <div><strong>26</strong><span>细分类型频道</span></div>
+      </div>
+    </div>
+    <div class="hero-visual" aria-hidden="true">
+      <div class="poster-stack">
+        <div class="poster-card poster-a"><img src="https://picsum.photos/seed/rr-juchang18/400/600" width="400" height="600" alt="长夜行舟悬疑剧集海报" loading="eager"></div>
+        <div class="poster-card poster-b"><img src="https://picsum.photos/seed/rr-dianying22/400/600" width="400" height="600" alt="雾港院线电影海报" loading="eager"></div>
+        <div class="poster-card poster-c"><img src="https://picsum.photos/seed/rr-hanju07/400/600" width="400" height="600" alt="春夜便利店韩剧海报" loading="eager"></div>
+      </div>
+      <div class="hero-badge"><b>9.3 分</b>《雾港》本周口碑第一</div>
+    </div>
+  </div>
+</section>
+
+<!-- 主体三栏门户 -->
+<div class="wrap">
+  <div class="layout">
+
+    <!-- 左：频道索引 -->
+    <aside class="channel-col">
+      <div class="panel">
+        <div class="panel-title">频道索引</div>
+        <ul class="channel-list">
+          <li><a href="/#channel">悬疑推理 <span>386</span></a></li>
+          <li><a href="/#channel">都市情感 <span>512</span></a></li>
+          <li><a href="/#channel">古装权谋 <span>274</span></a></li>
+          <li><a href="/#channel">科幻末日 <span>198</span></a></li>
+          <li><a href="/#channel">犯罪纪实 <span>143</span></a></li>
+          <li><a href="/#channel">职场商战 <span>167</span></a></li>
+          <li><a href="/#channel">青春校园 <span>231</span></a></li>
+          <li><a href="/#channel">家庭伦理 <span>189</span></a></li>
+          <li><a href="/#channel">喜剧短剧 <span>305</span></a></li>
+          <li><a href="/#channel">纪录片 <span>96</span></a></li>
+        </ul>
+      </div>
+      <div class="panel">
+        <div class="panel-title">更新提醒</div>
+        <ul class="rank-list">
+          <li><span class="rank-num">01</span><div><a href="/#update">长夜行舟</a><small>今天 20:00 第 18 集</small></div></li>
+          <li><span class="rank-num">02</span><div><a href="/#update">春夜便利店</a><small>今天 21:10 第 9 集</small></div></li>
+          <li><span class="rank-num">03</span><div><a href="/#update">雾港</a><small>11月24日 全片上线</small></div></li>
+          <li><span class="rank-num">04</span><div><a href="/#update">第九次庭审</a><small>11月23日 第 6 集</small></div></li>
+        </ul>
+      </div>
+    </aside>
+
+    <!-- 中：主内容 -->
+    <main>
+
+      <!-- 1 主题领域概览 -->
+      <section class="block" id="overview">
+        <div class="block-head">
+          <h2>影视内容全景概览</h2>
+          <p>类型方向 · 当前值得关注的具体条目</p>
+        </div>
+        <div class="overview">
+          <p>
+            当下的华语与海外剧集市场，最值得关注的几条线分别是：<strong>悬疑推理</strong>从单案件走向长线群像，代表是《长夜行舟》用一条沉船案串起三代人的秘密；<strong>都市情感</strong>不再只谈恋爱，更多把职场、原生家庭、代际关系嵌进主线，如《春夜便利店》以夜班店员视角切入城市孤独；<strong>古装权谋</strong>今年偏向小成本高密度叙事，《山河渡》用 24 集讲完一场夺嫡。
+          </p>
+          <p>
+            电影端，院线片与流媒体片的界限越来越模糊。《雾港》这类犯罪悬疑片选择先在流媒体上线再补院线点映，口碑扩散更快；纪录片方向则以<strong>犯罪纪实</strong>和<strong>城市观察</strong>两条支线增长明显。对观众来说，真正的问题不是「有没有可看的」，而是「先看哪一部、值不值得投入十几个小时」——这也是把类型、单集时长、更新节奏、口碑曲线放在一起比较的意义。
+          </p>
+          <p>
+            本周值得优先关注的具体条目包括：《长夜行舟》第 18 集完成第一个大反转、《雾港》全片上线获 9.3 分、《第九次庭审》进入法庭对峙高潮、《春夜便利店》第 9 集首次揭开女主过往。喜欢快节奏的可以从<strong>犯罪悬疑</strong>入手，偏好生活流的建议先看都市情感线，需要轻松解压的则直接进喜剧短剧频道。
+          </p>
+          <div class="overview-tags">
+            <span>长线群像悬疑</span><span>夜班城市叙事</span><span>24集小体量古装</span><span>流媒体先发电影</span><span>犯罪纪实纪录片</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2 精选内容推荐 -->
+      <section class="block" id="pick">
+        <div class="block-head">
+          <h2>本周精选片单</h2>
+          <a class="block-more" href="/#channel">查看全部 26 个类型 →</a>
+        </div>
+        <div class="card-grid">
+
+          <article class="card">
+            <div class="card-thumb">
+              <img src="https://picsum.photos/seed/changye-xingzhou18/400/300" width="400" height="300" alt="长夜行舟沉船悬疑剧剧照" loading="lazy">
+              <span class="card-score">9.2</span>
+            </div>
+            <div class="card-body">
+              <div class="card-type">国产剧 · 悬疑推理</div>
+              <h3>长夜行舟</h3>
+              <p class="card-desc">一桩 1998 年沉船案在 2026 年被重新打捞，三条时间线交叉推进。第 18 集完成第一次真相反转，前 17 集埋的船员名单线索全部回收。</p>
+              <div class="card-tags"><span>多线叙事</span><span>沉船案</span><span>群像</span></div>
+              <div class="card-meta"><span>更新至 18 集</span><b>今日 20:00</b></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-thumb">
+              <img src="https://picsum.photos/seed/wugang-movie22/400/300" width="400" height="300" alt="雾港犯罪悬疑电影剧照" loading="lazy">
+              <span class="card-score">9.3</span>
+            </div>
+            <div class="card-body">
+              <div class="card-type">院线电影 · 犯罪悬疑</div>
+              <h3>雾港</h3>
+              <p class="card-desc">港口缉私警察与走私链中间人的七日博弈，全片 118 分钟几乎不离开雨夜码头。结尾那场无对白的吊机对峙，是今年最被讨论的单场戏。</p>
+              <div class="card-tags"><span>雨夜美学</span><span>缉私题材</span><span>单场景</span></div>
+              <div class="card-meta"><span>全片已上线</span><b>11-24</b></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-thumb">
+              <img src="https://picsum.photos/seed/chunye-bianli07/400/300" width="400" height="300" alt="春夜便利店都市情感韩剧剧照" loading="lazy">
+              <span class="card-score">8.8</span>
+            </div>
+            <div class="card-body">
+              <div class="card-type">韩剧 · 都市情感</div>
+              <h3>春夜便利店</h3>
+              <p class="card-desc">24 小时便利店的夜班店员与常客之间的十二个夜晚。第 9 集首次交代女主离开上一份工作的原因，把此前所有沉默的镜头都重新解释了一遍。</p>
+              <div class="card-tags"><span>夜班群像</span><span>城市孤独</span><span>慢节奏</span></div>
+              <div class="card-meta"><span>更新至 9 集</span><b>今日 21:10</b></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-thumb">
+              <img src="https://picsum.photos/seed/dijiuting-shen11/400/300" width="400" height="300" alt="第九次庭审法庭剧剧照" loading="lazy">
+              <span class="card-score">8.9</span>
+            </div>
+            <div class="card-body">
+              <div class="card-type">美剧 · 犯罪庭审</div>
+              <h3>第九次庭审</h3>
+              <p class="card-desc">同一案件被重审九次，每一季聚焦一次庭审。第 6 集辩方抛出新证人，控方证据链出现第一道裂缝，是全季节奏最紧的一集。</p>
+              <div class="card-tags"><span>法庭对峙</span><span>重审结构</span><span>证据链</span></div>
+              <div class="card-meta"><span>更新至 6 集</span><b>11-23</b></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-thumb">
+              <img src="https://picsum.photos/seed/shanhe-du14/400/300" width="400" height="300" alt="山河渡古装权谋剧剧照" loading="lazy">
+              <span class="card-score">8.5</span>
+            </div>
+            <div class="card-body">
+              <div class="card-type">国产剧 · 古装权谋</div>
+              <h3>山河渡</h3>
+              <p class="card-desc">24 集讲完一场夺嫡，没有注水支线。第 12 集开始进入夺印阶段，朝堂戏密度明显上升，适合不喜欢长线权谋的观众一次性看完。</p>
+              <div class="card-tags"><span>小体量</span><span>夺嫡</span><span>朝堂群戏</span></div>
+              <div class="card-meta"><span>全 24 集完结</span><b>11-18</b></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-thumb">
+              <img src="https://picsum.photos/seed/lingdian-gongyu06/400/300" width="400" height="300" alt="零点公寓科幻末日剧剧照" loading="lazy">
+              <span class="card-score">8.4</span>
+            </div>
+            <div class="card-body">
+              <div class="card-type">国产剧 · 科幻末日</div>
+              <h3>零点公寓</h3>
+              <p class="card-desc">一栋楼在每天零点重置，住户必须在天亮前找到规则漏洞。设定驱动型剧集，第 5 集给出「谁在记录」的关键线索，世界观开始外扩。</p>
+              <div class="card-tags"><span>时间循环</span><span>规则解谜</span><span>单元结构</span></div>
+              <div class="card-meta"><span>更新至 5 集</span><b>11-22</b></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-thumb">
+              <img src="https://picsum.photos/seed/zaiban-jingju19/400/300" width="400" height="300" alt="夜班警局职场剧剧照" loading="lazy">
+              <span class="card-score">8.6</span>
+            </div>
+            <div class="card-body">
+              <div class="card-type">日剧 · 职场群像</div>
+              <h3>夜班警局</h3>
+              <p class="card-desc">只拍夜班时段的派出所，每集一个报案人。第 7 集用一起走失案串起前六集所有次要角色，是典型的「回头补线索」式设计。</p>
+              <div class="card-tags"><span>单元剧</span><span>夜班日常</span><span>群像</span></div>
+              <div class="card-meta"><span>更新至 7 集</span><b>11-21</b></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-thumb">
+              <img src="https://picsum.photos/seed/zhonglou-jishi08/400/300" width="400" height="300" alt="钟楼纪事犯罪纪实纪录片剧照" loading="lazy">
+              <span class="card-score">9.0</span>
+            </div>
+            <div class="card-body">
+              <div class="card-type">纪录片 · 犯罪纪实</div>
+              <h3>钟楼纪事</h3>
+              <p class="card-desc">六集篇幅还原一宗跨省连环案，全部使用当年卷宗与当事人访谈。第三集关于证据保存的讨论，是今年纪录片里最扎实的一段。</p>
+              <div class="card-tags"><span>卷宗还原</span><span>访谈体</span><span>证据链</span></div>
+              <div class="card-meta"><span>全 6 集完结</span><b>11-15</b></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-thumb">
+              <img src="https://picsum.photos/seed/xiaoqu-xiju33/400/300" width="400" height="300" alt="小区喜剧短剧剧照" loading="lazy">
+              <span class="card-score">8.2</span>
+            </div>
+            <div class="card-body">
+              <div class="card-type">短剧 · 喜剧</div>
+              <h3>小区有大事</h3>
+              <p class="card-desc">每集 8 分钟，讲一个老旧小区的邻里纠纷。第 10 集「电梯加装」单集完成度极高，适合通勤或睡前当作轻量解压内容。</p>
+              <div class="card-tags"><span>单集8分钟</span><span>邻里喜剧</span><span>轻量</span></div>
+              <div class="card-meta"><span>更新至 10 集</span><b>11-24</b></div>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- 3 最新更新 -->
+      <section class="block" id="update">
+        <div class="block-head">
+          <h2>最新更新与今日动态</h2>
+          <p>2026-11-25 更新</p>
+        </div>
+        <div class="update-list">
+          <div class="update-item"><div class="update-time">今天 20:00</div><div><h4>长夜行舟 <span class="tag-ep">第18集</span></h4><p>沉船名单最后一名船员身份揭晓，三条时间线首次交汇。</p></div></div>
+          <div class="update-item"><div class="update-time">今天 21:10</div><div><h4>春夜便利店 <span class="tag-ep">第9集</span></h4><p>女主离职原因首次交代，此前夜班沉默镜头被重新解释。</p></div></div>
+          <div class="update-item"><div class="update-time">今天 12:00</div><div><h4>零点公寓 <span class="tag-ep">第6集</span></h4><p>零点重置规则出现例外，一名住户保留了前一天的记忆。</p></div></div>
+          <div class="update-item"><div class="update-time">今天 09:30</div><div><h4>小区有大事 <span class="tag-ep">第11集</span></h4><p>新单集上线，主题是「快递柜之争」，单集时长 9 分钟。</p></div></div>
+          <div class="update-item"><div class="update-time">昨天 22:40</div><div><h4>第九次庭审 <span class="tag-ep">第7集</span></h4><p>控方证人当庭改口，辩方申请休庭，下一集为庭外调查。</p></div></div>
+          <div class="update-item"><div class="update-time">昨天 18:20</div><div><h4>雾港 · 导演剪辑版</h4><p>新增 9 分钟码头前史段落，补齐中间人角色的动机。</p></div></div>
+          <div class="update-item"><div class="update-time">11月24日</div><div><h4>山河渡 · 番外篇</h4><p>番外「印下」上线，补完夺印阶段被删的两场朝堂戏。</p></div></div>
+          <div class="update-item"><div class="update-time">11月23日</div><div><h4>夜班警局 <span class="tag-ep">第8集</span></h4><p>走失案收尾，前七集报案人集体返场，形成闭环。</p></div></div>
+          <div class="update-item"><div class="update-time">11月22日</div><div><h4>钟楼纪事 · 第六集</h4><p>纪录片完结，最后一集公开当年未采用的访谈素材。</p></div></div>
+          <div class="update-item"><div class="update-time">11月21日</div><div><h4>冬季档片单</h4><p>12 部新剧定档 12 月，悬疑类占 5 部，古装类占 3 部。</p></div></div>
+        </div>
+      </section>
+
+      <!-- 4 分类入口 -->
+      <section class="block" id="channel">
+        <div class="block-head">
+          <h2>按类型找片</h2>
+          <p>点击筛选对应类型条目</p>
+        </div>
+        <div class="cat-grid" id="catGrid">
+          <button class="cat-btn on" type="button" data-cat="all"><strong>全部</strong><span>4,860 条</span></button>
+          <button class="cat-btn" type="button" data-cat="悬疑推理"><strong>悬疑推理</strong><span>长线群像 · 反转结构</span></button>
+          <button class="cat-btn" type="button" data-cat="都市情感"><strong>都市情感</strong><span>职场 · 原生家庭</span></button>
+          <button class="cat-btn" type="button" data-cat="古装权谋"><strong>古装权谋</strong><span>小体量 · 朝堂群戏</span></button>
+          <button class="cat-btn" type="button" data-cat="科幻末日"><strong>科幻末日</strong><span>规则解谜 · 循环</span></button>
+          <button class="cat-btn" type="button" data-cat="犯罪纪实"><strong>犯罪纪实</strong><span>卷宗 · 访谈体</span></button>
+          <button class="cat-btn" type="button" data-cat="职场群像"><strong>职场群像</strong><span>单元剧 · 夜班日常</span></button>
+          <button class="cat-btn" type="button" data-cat="喜剧"><strong>喜剧短剧</strong><span>单集 8 分钟</span></button>
+          <button class="cat-btn" type="button" data-cat="犯罪悬疑"><strong>犯罪悬疑电影</strong><span>院线 · 流媒体</span></button>
+        </div>
+      </section>
+
+      <!-- 5 深度解析 -->
+      <section class="block" id="deep">
+        <div class="block-head">
+          <h2>深度解析：同一类型里，怎么判断哪部值得追</h2>
+        </div>
+        <article class="article">
+          <p>
+            以悬疑推理为例，2026 年上线的同类作品至少有二十余部，但真正能撑住「长线群像」结构的并不多。判断一部悬疑剧值不值得投入，可以从三个具体维度看：<strong>案件密度、线索回收率、人物动机的可信度</strong>。这三个维度比单纯看评分更有效，也更适合用来比较《长夜行舟》与《零点公寓》这类结构完全不同的作品。
+          </p>
+
+          <h3>案件密度决定前几集的耐心成本</h3>
+          <p>
+            《长夜行舟》前 6 集只推进一桩沉船案，但每集都会抛出一条新的人物支线；《零点公寓》则每集一个规则漏洞，属于单元推进。前者需要观众记住大量人物关系，后者只需要记住规则清单。<strong>如果你习惯倍速或碎片时间观看，单元结构明显更友好</strong>；如果你喜欢在弹幕里和人对线索，长线群像的讨论空间更大。
+          </p>
+
+          <h3>线索回收率是口碑分水岭</h3>
+          <p>
+            悬疑剧最大的失分点不是节奏慢，而是埋了线索不回收。《长夜行舟》第 18 集把前 17 集出现的船员名单、旧照片、港口值班表全部对应上，属于高回收率；而不少同类型作品在第 8 集之后开始遗忘早期伏笔，观众评分会明显下滑。判断方法很直接：看更新到第 10 集左右的短评区，如果出现大量「前面那条线呢」的追问，回收率大概率不高。
+          </p>
+          <div class="quote">
+            一个可操作的判断顺序：先看单集时长 → 再看更新节奏 → 最后看第 8 到第 10 集的口碑曲线。前 3 集的高分往往是新鲜感，第 8 集之后还能稳住的，才是真正结构扎实的剧。
+          </div>
+
+          <h3>人物动机是否经得起追问</h3>
+          <p>
+            《雾港》之所以拿到 9.3 分，很大程度上是因为反派中间人的每一步行动都能在片中找到动机支撑，包括导演剪辑版补上的 9 分钟前史。《第九次庭审》则把动机问题直接变成叙事核心——同一案件重审九次，每一次都在重新解释「为什么」。相较之下，一些古装权谋剧里角色突然翻脸的段落，往往缺乏前期铺垫，观众只能靠演员表演补足。
+          </p>
+
+          <h3>都市情感与悬疑的评判标准完全不同</h3>
+          <p>
+            用悬疑的标准去衡量《春夜便利店》会得出错误结论。这类生活流作品的关键指标是<strong>细节真实度</strong>与<strong>情绪节奏</strong>：夜班店员整理临期便当的手法、凌晨三点便利店的灯光色温、常客点单习惯的变化，这些细节是否可信，决定了整部剧的质感。第 9 集之所以口碑上扬，正是因为它用一个具体的工作场景解释了女主此前所有回避行为，而不是靠台词直说。
+          </p>
+
+          <h3>电影端：先院线还是先流媒体</h3>
+          <p>
+            《雾港》选择流媒体先发，好处是口碑扩散快、讨论集中；代价是大银幕上那场雨夜吊机戏的压迫感会被削弱。类似选择的还有今年的几部犯罪悬疑片。判断标准可以简化为：<strong>依赖声画空间的作品优先大屏，依赖信息密度的作品在小屏同样成立</strong>。庭审类、纪实类更适合小屏反复暂停看细节；动作、灾难、单场景对峙则值得留到影院。
+          </p>
+
+          <ul>
+            <li>悬疑推理：看第 8—10 集口碑是否稳住，比看首播评分可靠。</li>
+            <li>都市情感：看具体职业细节是否可信，而非看恋爱线甜度。</li>
+            <li>古装权谋：看体量与支线数量，24 集以内通常更紧凑。</li>
+            <li>犯罪纪实：看是否公开原始卷宗与当事人访谈，而非只看结论。</li>
+            <li>喜剧短剧：看单集时长与笑点密度，8—10 分钟最适配通勤。</li>
+          </ul>
+        </article>
+      </section>
+
+      <!-- 6 体验指南 -->
+      <section class="block" id="guide">
+        <div class="block-head">
+          <h2>观看顺序与投入判断指南</h2>
+          <p>从哪部开始 · 怎么比较同类条目</p>
+        </div>
+        <div class="steps">
+          <div class="step"><div class="step-no">1</div><div><h4>先按可用时间选体量</h4><p>每天只有 30 分钟，优先《小区有大事》这类单集 8 分钟短剧；有整块周末，再考虑《山河渡》24 集连看。</p></div></div>
+          <div class="step"><div class="step-no">2</div><div><h4>再按情绪需求选类型</h4><p>想动脑进悬疑推理与科幻末日；想放松进都市情感与喜剧；想了解真实事件进犯罪纪实。</p></div></div>
+          <div class="step"><div class="step-no">3</div><div><h4>看前 2 集定去留</h4><p>第 1 集看设定是否成立，第 2 集看人物是否立住。两集都提不起兴趣的，直接换条目，不必强追。</p></div></div>
+          <div class="step"><div class="step-no">4</div><div><h4>用第 8 集口碑做二次判断</h4><p>更新至第 8 集后的评分曲线最能反映结构稳定性，尤其适用于长线悬疑与群像剧。</p></div></div>
+          <div class="step"><div class="step-no">5</div><div><h4>同类条目横向比较三件事</h4><p>单集时长、更新频率、是否有明确完结计划。有完结计划的小体量剧，投入风险更低。</p></div></div>
+        </div>
+
+        <div class="compare" style="margin-top:18px">
+          <div class="compare-card a">
+            <h4>长线群像型（如《长夜行舟》）</h4>
+            <dl>
+              <dt>适合</dt><dd>愿意记人物关系、喜欢讨论线索的观众</dd>
+              <dt>投入成本</dt><dd>较高，前 6 集需要耐心</dd>
+              <dt>回报</dt><dd>第 18 集级别的高密度回收</dd>
+              <dt>风险</dt><dd>支线过多时容易失焦</dd>
+            </dl>
+          </div>
+          <div class="compare-card b">
+            <h4>单元规则型（如《零点公寓》）</h4>
+            <dl>
+              <dt>适合</dt><dd>碎片时间观看、偏好解谜的观众</dd>
+              <dt>投入成本</dt><dd>低，单集可独立成立</dd>
+              <dt>回报</dt><dd>每集一个明确答案</dd>
+              <dt>风险</dt><dd>世界观外扩后容易失去规则感</dd>
+            </dl>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7 FAQ -->
+      <section class="block faq" id="faq">
+        <div class="block-head">
+          <h2>常见问题</h2>
+        </div>
+        <details open>
+          <summary>悬疑推理类剧集一般多久更新一次？</summary>
+          <div class="faq-body">国产悬疑剧常见周更 4 集或日更 2 集，《长夜行舟》目前是每天 1 集、周五加更 2 集的节奏。韩剧多为每周 2 集，《春夜便利店》是周一、周二各 1 集。美剧庭审类通常周更 1 集，《第九次庭审》为每周四更新。</div>
+        </details>
+        <details>
+          <summary>《长夜行舟》和《零点公寓》有什么区别？</summary>
+          <div class="faq-body">前者是长线群像悬疑，三条时间线交叉，需要记人物关系，线索在第 18 集集中回收；后者是单元规则解谜，每集一个零点重置的规则漏洞，单集独立成立。想连续追一条大主线选前者，想随时看随时停选后者。</div>
+        </details>
+        <details>
+          <summary>第一次接触犯罪纪实纪录片，从哪部开始看比较好？</summary>
+          <div class="faq-body">建议从《钟楼纪事》第三集开始。这一集独立讲证据保存问题，不依赖前两集的人物关系，看完再回头补前两集会更顺。全片 6 集，总时长约 4 小时。</div>
+        </details>
+        <details>
+          <summary>悬疑类作品的评判标准通常是什么？</summary>
+          <div class="faq-body">主要看三点：案件密度是否与集数匹配、前期埋下的线索是否回收、人物动机是否经得起追问。第 8 到第 10 集的口碑曲线通常比首播评分更能反映结构稳定性。</div>
+        </details>
+        <details>
+          <summary>《雾港》是先在电影院看还是等流媒体？</summary>
+          <div class="faq-body">《雾港》已在流媒体全片上线，同时保留部分院线点映。它依赖雨夜码头的声画空间，大银幕体验更好；但如果你更关注案情信息与人物动机，小屏暂停看细节反而更清楚，导演剪辑版还补了 9 分钟前史。</div>
+        </details>
+        <details>
+          <summary>都市情感剧和古装权谋剧能放在一起比较吗？</summary>
+          <div class="faq-body">不能直接用同一套标准。都市情感看细节真实度与情绪节奏，比如《春夜便利店》里夜班流程是否可信；古装权谋看体量、支线数量与朝堂戏密度，比如《山河渡》24 集讲完夺嫡是否紧凑。两类作品适合的观众和使用场景也不同。</div>
+        </details>
+      </section>
+
+      <!-- 8 用户评论 -->
+      <section class="block" id="comments">
+        <div class="block-head">
+          <h2>观众评论</h2>
+          <p>近 30 天 · 精选 16 条</p>
+        </div>
+        <div class="comment-grid">
+          <div class="comment"><div class="comment-top"><span class="avatar" style="background:#e06a7e">林</span><b>林间慢跑</b><em>今天 21:42</em></div><p><span class="cmt-ref">《长夜行舟》</span>第 18 集看完直接坐了一会儿。名单那条线居然从第 3 集就有铺垫，回去重看第一集才发现值班表早就给了。</p></div>
+          <div class="comment"><div class="comment-top"><span class="avatar" style="background:#5b8fd6">阿</span><b>阿澈不熬夜</b><em>今天 20:15</em></div><p>《春夜便利店》节奏是真的慢，第 4 集我差点弃了。但第 9 集把前面那些沉默镜头全解释了，现在回头觉得慢得有道理。</p></div>
+          <div class="comment"><div class="comment-top"><span class="avatar" style="background:#d99a4a">南</span><b>南桥旧事</b><em>今天 18:03</em></div><p>《雾港》导演剪辑版那 9 分钟加得值，中间人为什么要走那条线，终于说得通了。原版确实有点跳。</p></div>
+          <div class="comment"><div class="comment-top"><span class="avatar" style="background:#4fa89b">周</span><b>周末看片计划</b><em>昨天 23:11</em></div><p>《山河渡》24 集一口气看完，夺印那段朝堂戏密度很高。缺点是配角脸有点分不清，得暂停认人。</p></div>
+          <div class="comment"><div class="comment-top"><span class="avatar" style="background:#8a6fd0">小</span><b>小满追剧</b><em>昨天 22:30</em></div><p>《第九次庭审》第 6 集证人改口那段，我暂停了三遍才理清证据链。这种剧真的不能倍速。</p></div>
+          <div class="comment"><div class="comment-top"><span class="avatar" style="background:#d0645e">夜</span><b>夜班便利店常客</b><em>昨天 21:08</em></div><p>作为真的上过夜班的人说一句，《春夜便利店》里整理临期便当的手法是对的，连贴标签的顺序都没错，这点很加分。</p></div>
+          <div class="comment"><div class="comment-top"><span class="avatar" style="background:#5e8fc2">老</span><b>老陈看片</b><em>11月24日 20:44</em></div><p>《钟楼纪事》第三集讲证据保存，比很多剧的推理段落都扎实。纪录片反而更像悬疑。</p></div>
+          <div class="comment"><div class="comment-top"><span class="avatar" style="background:#c2934e">一</span><b>一只柯基</b><em>11月24日 15:26</em></div><p>《小区有大事》第 10 集电梯加装，笑点很密但结尾有点硬煽情。整体还是通勤神器，单集 8 分钟刚好。</p></div>
+          <div class="comment"><div class="comment-top"><span class="avatar" style="background:#6a9fd8">木</span><b>木木今天看什么</b><em>11月23日 22:52</em></div><p>《零点公寓》第 5 集那个「谁在记录」的线索一出来，我立刻把前四集重看了一遍。规则类剧就得这么玩。</p></div>
+          <div class="comment"><div class="comment-top"><span class="avatar" style="background:#cf7b9a">星</span><b>星野不睡</b><em>11月23日 19:37</em></div><p>《夜班警局》第 7 集把前六集报案人全串起来，这种回头补线索的设计挺少见的，值得再看一遍。</p></div>
+          <div class="comment"><div class="comment-top"><span class="avatar" style="background:#72a86f">大</span><b>大橘为重</b><em>11月22日 21:19</em></div><p>《山河渡》番外「印下」补的那两场戏，其实应该放正片里。放番外很多人会漏掉。</p></div>
+          <div class="comment"><div class="comment-top"><span class="avatar" style="background:#b06fcf">蓝</span><b>蓝莓吐司</b><em>11月22日 14:05</em></div><p>不太能接受《零点公寓》第 6 集给主角开例外，规则类最怕的就是主角特殊化，希望后面能圆回来。</p></div>
+          <div class="comment"><div class="comment-top"><span class="avatar" style="background:#d1894f">何</span><b>何处不相逢</b><em>11月21日 23:40</em></div><p>《长夜行舟》前六集是真的慢，我是靠弹幕里有人整理人物关系表才撑下来的。建议新观众先看那张表。</p></div>
+          <div class="comment"><div class="comment-top"><span class="avatar" style="background:#5f9fc4">桃</span><b>桃子汽水</b><em>11月21日 18:12</em></div><p>《春夜便利店》第 9 集之后评分涨了 0.3，说明观众还是认细节的。前面弃剧的可以回来补。</p></div>
+          <div class="comment"><div class="comment-top"><span class="avatar" style="background:#a87dd6">深</span><b>深海鱼罐头</b><em>11月20日 22:03</em></div><p>《雾港》那场吊机对峙我看了两遍，一句台词没有，全靠雨声和金属摩擦声撑起来，影院看应该更猛。</p></div>
+          <div class="comment"><div class="comment-top"><span class="avatar" style="background:#d07171">顾</span><b>顾言不追剧</b><em>11月20日 11:28</em></div><p>《第九次庭审》重审结构挺新鲜，但第二季如果还是同一案件，可能会疲。先观望。</p></div>
+        </div>
+      </section>
+
+      <!-- 9 相关资讯 -->
+      <section class="block" id="news">
+        <div class="block-head">
+          <h2>影视资讯</h2>
+          <p>近 30 天 · 6 条</p>
+        </div>
+        <div class="news-list">
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/news-dongji12/600/400" width="600" height="400" alt="冬季档新剧定档发布会现场" loading="lazy">
+            <div class="news-body">
+              <div class="news-date">2026-11-25</div>
+              <h4>冬季档 12 部新剧定档，《长夜行舟》第二季确认续订</h4>
+              <p>12 月定档新剧中悬疑类占 5 部，古装类 3 部，都市情感 4 部。同一天确认《长夜行舟》第二季进入筹备，预计 2027 年秋季上线。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/news-wugang23/600/400" width="600" height="400" alt="雾港导演剪辑版上线讨论" loading="lazy">
+            <div class="news-body">
+              <div class="news-date">2026-11-24</div>
+              <h4>《雾港》导演剪辑版上线，新增 9 分钟码头前史</h4>
+              <p>补完中间人角色的动机段落，片方同时公布院线点映城市名单，共 18 个城市参与。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/news-jishi09/600/400" width="600" height="400" alt="钟楼纪事纪录片公开未采用素材" loading="lazy">
+            <div class="news-body">
+              <div class="news-date">2026-11-22</div>
+              <h4>《钟楼纪事》完结，公开当年未采用的访谈素材</h4>
+              <p>第六集上线同时放出约 40 分钟补充访谈，涉及证据保存流程的原始讨论，引发纪录片圈内讨论。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/news-shanhe16/600/400" width="600" height="400" alt="山河渡番外篇上线" loading="lazy">
+            <div class="news-body">
+              <div class="news-date">2026-11-18</div>
+              <h4>《山河渡》番外「印下」上线，补完两场朝堂戏</h4>
+              <p>番外时长 22 分钟，主要补足夺印阶段被删的配角对峙段落，主演全员回归。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/news-duanju31/600/400" width="600" height="400" alt="短剧单集时长趋势讨论" loading="lazy">
+            <div class="news-body">
+              <div class="news-date">2026-11-14</div>
+              <h4>短剧单集时长回落到 8 分钟区间，通勤场景成主要考量</h4>
+              <p>多家制作方在新片单中把单集控制在 8—10 分钟，平台侧也开始按「通勤可看完」标注时长。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/news-tingshen27/600/400" width="600" height="400" alt="第九次庭审重审结构讨论" loading="lazy">
+            <div class="news-body">
+              <div class="news-date">2026-11-08</div>
+              <h4>《第九次庭审》重审结构引讨论，第二季是否续用同一案件</h4>
+              <p>主创在访谈中表示第二季会换案件但保留重审框架，观众对「同一案件九次」的耐心成为讨论焦点。</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 10 相关推荐 -->
+      <section class="block" id="related">
+        <div class="block-head">
+          <h2>延伸方向推荐</h2>
+          <p>从具体条目延伸到相邻类型</p>
+        </div>
+        <div class="tag-index">
+          <a href="/#pick">多线叙事悬疑剧 <i>18 部</i></a>
+          <a href="/#pick">夜班城市生活流 <i>11 部</i></a>
+          <a href="/#pick">小体量古装权谋 <i>9 部</i></a>
+          <a href="/#pick">规则解谜设定剧 <i>7 部</i></a>
+          <a href="/#pick">法庭庭审题材 <i>12 部</i></a>
+          <a href="/#pick">犯罪纪实纪录片 <i>6 部</i></a>
+          <a href="/#pick">单集 10 分钟内短剧 <i>24 部</i></a>
+          <a href="/#pick">流媒体先发犯罪片 <i>14 部</i></a>
+        </div>
+      </section>
+
+      <!-- 11 补充：口碑榜单 + 时间线 -->
+      <section class="block" id="board">
+        <div class="block-head">
+          <h2>本周口碑榜与条目时间线</h2>
+          <p>统计截至 2026-11-25</p>
+        </div>
+        <div class="compare">
+          <div class="compare-card a">
+            <h4>本周口碑榜</h4>
+            <dl>
+              <dt>1. 雾港 · 9.3</dt><dd>犯罪悬疑电影，导演剪辑版上线后回升 0.1</dd>
+              <dt>2. 长夜行舟 · 9.2</dt><dd>第 18 集线索集中回收，评分较上周上涨 0.2</dd>
+              <dt>3. 钟楼纪事 · 9.0</dt><dd>犯罪纪实纪录片，全 6 集完结</dd>
+              <dt>4. 第九次庭审 · 8.9</dt><dd>庭审对峙集播出后稳定</dd>
+              <dt>5. 春夜便利店 · 8.8</dt><dd>第 9 集解释动机后上涨 0.3</dd>
+            </dl>
+          </div>
+          <div class="compare-card b">
+            <h4>近期条目时间线</h4>
+            <div class="timeline" style="margin-top:6px">
+              <div class="tl-item"><div class="tl-date">11-25</div><h4>《长夜行舟》第 18 集</h4><p>三条时间线首次交汇</p></div>
+              <div class="tl-item"><div class="tl-date">11-24</div><h4>《雾港》导演剪辑版</h4><p>新增 9 分钟前史段落</p></div>
+              <div class="tl-item"><div class="tl-date">11-22</div><h4>《钟楼纪事》完结</h4><p>公开未采用访谈素材</p></div>
+              <div class="tl-item"><div class="tl-date">11-18</div><h4>《山河渡》番外上线</h4><p>补完两场朝堂戏</p></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- 右：辅助栏 -->
+    <aside class="side-col">
+      <div class="panel">
+        <div class="panel-title">今日热榜</div>
+        <ul class="rank-list">
+          <li><span class="rank-num">1</span><div><a href="/#pick">雾港</a><small>电影 · 9.3 分 · 昨日上线</small></div></li>
+          <li><span class="rank-num">2</span><div><a href="/#pick">长夜行舟</a><small>国产剧 · 9.2 分 · 更新至 18 集</small></div></li>
+          <li><span class="rank-num">3</span><div><a href="/#pick">春夜便利店</a><small>韩剧 · 8.8 分 · 更新至 9 集</small></div></li>
+          <li><span class="rank-num">4</span><div><a href="/#pick">钟楼纪事</a><small>纪录片 · 9.0 分 · 全 6 集</small></div></li>
+          <li><span class="rank-num">5</span><div><a href="/#pick">第九次庭审</a><small>美剧 · 8.9 分 · 更新至 7 集</small></div></li>
+          <li><span class="rank-num">6</span><div><a href="/#pick">山河渡</a><small>国产剧 · 8.5 分 · 已完结</small></div></li>
+          <li><span class="rank-num">7</span><div><a href="/#pick">零点公寓</a><small>国产剧 · 8.4 分 · 更新至 6 集</small></div></li>
+          <li><span class="rank-num">8</span><div><a href="/#pick">夜班警局</a><small>日剧 · 8.6 分 · 更新至 8 集</small></div></li>
+        </ul>
+      </div>
+      <div class="panel">
+        <div class="panel-title">更新节奏速查</div>
+        <ul class="rank-list">
+          <li><div><a href="/#update">长夜行舟</a><small>每日 1 集 · 周五加更 2 集</small></div></li>
+          <li><div><a href="/#update">春夜便利店</a><small>周一、周二各 1 集</small></div></li>
+          <li><div><a href="/#update">第九次庭审</a><small>每周四 1 集</small></div></li>
+          <li><div><a href="/#update">零点公寓</a><small>每周三、周六各 1 集</small></div></li>
+          <li><div><a href="/#update">小区有大事</a><small>每周一、三、五各 1 集</small></div></li>
+        </ul>
+      </div>
+    </aside>
+
+  </div>
+</div>
+
+<!-- 页尾 -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="logo" href="/#top">
+          <svg class="logo-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+            <rect x="2" y="2" width="36" height="36" rx="11" fill="url(#lg2)"/>
+            <path d="M16 13.5v13l11-6.5-11-6.5z" fill="#fff"/>
+            <circle cx="31" cy="10" r="3.4" fill="#ffd7a8"/>
+            <defs>
+              <linearGradient id="lg2" x1="2" y1="2" x2="38" y2="38" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#ff5a7a"/><stop offset="1" stop-color="#ff9a5a"/>
+              </linearGradient>
+            </defs>
+          </svg>
+          <span class="logo-text">柔柔<em>影视</em></span>
+        </a>
+        <p>以类型为线索整理剧集与电影，提供更新日历、单集看点拆解与观众评分，帮你在决定投入十几个小时之前先判断值不值得。</p>
+      </div>
+      <div class="footer-col">
+        <h4>内容频道</h4>
+        <ul>
+          <li><a href="/#channel">悬疑推理</a></li>
+          <li><a href="/#channel">都市情感</a></li>
+          <li><a href="/#channel">古装权谋</a></li>
+          <li><a href="/#channel">科幻末日</a></li>
+          <li><a href="/#channel">犯罪纪实</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>找片入口</h4>
+        <ul>
+          <li><a href="/#pick">本周精选片单</a></li>
+          <li><a href="/#update">更新日历</a></li>
+          <li><a href="/#board">口碑榜</a></li>
+          <li><a href="/#related">延伸推荐</a></li>
+          <li><a href="/#news">影视资讯</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>观看参考</h4>
+        <ul>
+          <li><a href="/#deep">深度解析</a></li>
+          <li><a href="/#guide">观看顺序指南</a></li>
+          <li><a href="/#faq">常见问题</a></li>
+          <li><a href="/#comments">观众评论</a></li>
+          <li><a href="/#overview">内容概览</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 柔柔影视 · 本站条目信息、评分与评论均为示例内容，用于展示页面结构。</span>
+      <span>更新统计截至 2026-11-25</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  /* 站内搜索：本地筛选可见内容 */
+  var input = document.getElementById('siteSearch');
+  var box = document.getElementById('searchResult');
+  var items = [];
+  document.querySelectorAll('.card-body h3, .update-item h4, .article h3, .faq summary, .news-body h4, .comment p').forEach(function(el){
+    var text = el.textContent.trim();
+    var anchor = el.closest('section[id]');
+    items.push({text:text, id: anchor ? anchor.id : 'top'});
+  });
+  // 去重
+  var seen = {}, list = [];
+  items.forEach(function(it){
+    var key = it.text + '|' + it.id;
+    if(!seen[key]){ seen[key] = 1; list.push(it); }
+  });
+
+  function esc(s){ return s.replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+
+  function render(kw){
+    if(!kw){ box.classList.remove('active'); box.innerHTML=''; return; }
+    var k = kw.toLowerCase();
+    var hits = list.filter(function(it){ return it.text.toLowerCase().indexOf(k) > -1; }).slice(0,8);
+    if(!hits.length){
+      box.innerHTML = '<div class="search-empty">没有找到与「' + esc(kw) + '」相关的内容，试试「悬疑」「春夜」「庭审」。</div>';
+    } else {
+      box.innerHTML = hits.map(function(it){
+        var t = esc(it.text);
+        var idx = it.text.toLowerCase().indexOf(k);
+        var hl = esc(it.text.slice(0,idx)) + '<b>' + esc(it.text.slice(idx, idx + kw.length)) + '</b>' + esc(it.text.slice(idx + kw.length));
+        return '<a href="/#' + it.id + '">' + hl + '</a>';
+      }).join('');
+    }
+    box.classList.add('active');
+  }
+
+  input.addEventListener('input', function(){ render(this.value.trim()); });
+  input.addEventListener('focus', function(){ if(this.value.trim()) render(this.value.trim()); });
+  document.addEventListener('click', function(e){
+    if(!e.target.closest('.search-box')) box.classList.remove('active');
+  });
+  box.addEventListener('click', function(e){
+    if(e.target.closest('a')) box.classList.remove('active');
+  });
+
+  /* 分类筛选：作用于精选片单卡片 */
+  var catGrid = document.getElementById('catGrid');
+  var cards = document.querySelectorAll('#pick .card');
+  catGrid.addEventListener('click', function(e){
+    var btn = e.target.closest('.cat-btn');
+    if(!btn) return;
+    catGrid.querySelectorAll('.cat-btn').forEach(function(b){ b.classList.remove('on'); });
+    btn.classList.add('on');
+    var cat = btn.getAttribute('data-cat');
+    cards.forEach(function(card){
+      var type = card.querySelector('.card-type').textContent;
+      if(cat === 'all' || type.indexOf(cat) > -1){
+        card.style.display = '';
+      } else {
+        card.style.display = 'none';
+      }
+    });
+  });
+})();
+</script>
+</body>
+            </html>
